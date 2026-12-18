@@ -24,6 +24,3 @@ Rows are actual classes and columns are predicted classes. Class order: setosa, 
 | setosa | 10 | 0 | 0 |
 | versicolor | 0 | 10 | 0 |
 | virginica | 0 | 2 | 8 |
-
-## Conclusion
-I would choose the k-nearest neighbours model because it achieved 93.3% test accuracy, much higher than the 33.3% baseline. The decision tree also achieved 93.3%, so both models performed equally well on this test split. k-NN uses scaled features, which is important because it compares distances between flower measurements. The confusion matrix shows that k-NN classified all setosa flowers correctly and made only two errors among the other two species.
