@@ -3,7 +3,7 @@
 This project uses the Iris dataset to classify flowers into setosa, versicolor, or virginica from four measurements: sepal length, sepal width, petal length, and petal width.
 
 ## How to run
-1. Open `iris_completed.ipynb` in Google Colab or Jupyter.
+1. Open `iris_completed_no_images.ipynb` in Google Colab or Jupyter.
 2. Run all cells from top to bottom (`Runtime > Run all` in Colab).
 3. The Iris dataset is included with scikit-learn, so no separate dataset download is needed.
 
