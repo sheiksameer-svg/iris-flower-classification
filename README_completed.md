@@ -24,3 +24,6 @@ Rows are actual classes and columns are predicted classes. Class order: setosa, 
 | setosa | 10 | 0 | 0 |
 | versicolor | 0 | 10 | 0 |
 | virginica | 0 | 2 | 8 |
+
+# Conclusion 
+The KNN model achieved 93.33% test accuracy and correctly classified 28 out of 30 test samples. The Decision Tree model also achieved 93.33% accuracy, while the baseline model achieved 33.33%. Therefore, KNN was selected as the final model for this Iris flower classification project.
